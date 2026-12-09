@@ -2,12 +2,316 @@
   {
     "symbol": "PTT",
     "name": "PTT",
-    "price": 31.33,
-    "change_24h": -3.61,
-    "volume_24h": 26759612,
-    "high_24h": 31.8,
-    "low_24h": 30.86,
-    "rsi": 42.39,
+    "price": 30.99,
+    "change_24h": -4.65,
+    "volume_24h": 22315224,
+    "high_24h": 31.45,
+    "low_24h": 30.52,
+    "rsi": 46.45,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.54,
+    "sector": "Energy",
+    "timestamp": "2026-12-09T04:19:43.488354Z"
+  },
+  {
+    "symbol": "AOT",
+    "name": "AOT",
+    "price": 59.34,
+    "change_24h": -4.29,
+    "volume_24h": 13675202,
+    "high_24h": 60.23,
+    "low_24h": 58.45,
+    "rsi": 41.26,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.6,
+    "sector": "Transport",
+    "timestamp": "2026-12-09T04:19:43.488375Z"
+  },
+  {
+    "symbol": "ADVANC",
+    "name": "ADVANC",
+    "price": 265.8,
+    "change_24h": -0.82,
+    "volume_24h": 1740003,
+    "high_24h": 269.79,
+    "low_24h": 261.81,
+    "rsi": 50.89,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.1,
+    "sector": "Telecom",
+    "timestamp": "2026-12-09T04:19:43.488391Z"
+  },
+  {
+    "symbol": "CPALL",
+    "name": "CPALL",
+    "price": 55.27,
+    "change_24h": -1.74,
+    "volume_24h": 13748599,
+    "high_24h": 56.1,
+    "low_24h": 54.44,
+    "rsi": 48.7,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.2,
+    "sector": "Commerce",
+    "timestamp": "2026-12-09T04:19:43.488404Z"
+  },
+  {
+    "symbol": "SCC",
+    "name": "SCC",
+    "price": 377.38,
+    "change_24h": 4.83,
+    "volume_24h": 960114,
+    "high_24h": 383.04,
+    "low_24h": 371.72,
+    "rsi": 55.15,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.59,
+    "sector": "Construction",
+    "timestamp": "2026-12-09T04:19:43.488417Z"
+  },
+  {
+    "symbol": "KBANK",
+    "name": "KBANK",
+    "price": 151.56,
+    "change_24h": -0.62,
+    "volume_24h": 2183888,
+    "high_24h": 153.83,
+    "low_24h": 149.28,
+    "rsi": 45.71,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.15,
+    "sector": "Banking",
+    "timestamp": "2026-12-09T04:19:43.488431Z"
+  },
+  {
+    "symbol": "SCB",
+    "name": "SCB",
+    "price": 95.5,
+    "change_24h": -0.26,
+    "volume_24h": 8109948,
+    "high_24h": 96.94,
+    "low_24h": 94.07,
+    "rsi": 43.35,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.16,
+    "sector": "Banking",
+    "timestamp": "2026-12-09T04:19:43.488443Z"
+  },
+  {
+    "symbol": "BBL",
+    "name": "BBL",
+    "price": 165.11,
+    "change_24h": -2.01,
+    "volume_24h": 5291467,
+    "high_24h": 167.59,
+    "low_24h": 162.64,
+    "rsi": 49.15,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.22,
+    "sector": "Banking",
+    "timestamp": "2026-12-09T04:19:43.488457Z"
+  },
+  {
+    "symbol": "GULF",
+    "name": "GULF",
+    "price": 44.26,
+    "change_24h": -2.2,
+    "volume_24h": 5820158,
+    "high_24h": 44.92,
+    "low_24h": 43.59,
+    "rsi": 45.79,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.3,
+    "sector": "Energy",
+    "timestamp": "2026-12-09T04:19:43.488474Z"
+  },
+  {
+    "symbol": "PTTEP",
+    "name": "PTTEP",
+    "price": 135.88,
+    "change_24h": 0.65,
+    "volume_24h": 6289351,
+    "high_24h": 137.92,
+    "low_24h": 133.84,
+    "rsi": 49.68,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.07,
+    "sector": "Energy",
+    "timestamp": "2026-12-09T04:19:43.488486Z"
+  },
+  {
+    "symbol": "BDMS",
+    "name": "BDMS",
+    "price": 28.44,
+    "change_24h": -1.06,
+    "volume_24h": 23469681,
+    "high_24h": 28.87,
+    "low_24h": 28.02,
+    "rsi": 51.39,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.13,
+    "sector": "Healthcare",
+    "timestamp": "2026-12-09T04:19:43.488498Z"
+  },
+  {
+    "symbol": "TRUE",
+    "name": "TRUE",
+    "price": 10.18,
+    "change_24h": -1.19,
+    "volume_24h": 57293822,
+    "high_24h": 10.33,
+    "low_24h": 10.03,
+    "rsi": 43.69,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.24,
+    "sector": "Telecom",
+    "timestamp": "2026-12-09T04:19:43.488510Z"
+  },
+  {
+    "symbol": "BEM",
+    "name": "BEM",
+    "price": 8.62,
+    "change_24h": 0.84,
+    "volume_24h": 103783986,
+    "high_24h": 8.75,
+    "low_24h": 8.49,
+    "rsi": 49.5,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.09,
+    "sector": "Transport",
+    "timestamp": "2026-12-09T04:19:43.488541Z"
+  },
+  {
+    "symbol": "MINT",
+    "name": "MINT",
+    "price": 32.16,
+    "change_24h": 0.49,
+    "volume_24h": 8240284,
+    "high_24h": 32.64,
+    "low_24h": 31.67,
+    "rsi": 52.87,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.11,
+    "sector": "Food",
+    "timestamp": "2026-12-09T04:19:43.488559Z"
+  },
+  {
+    "symbol": "CPN",
+    "name": "CPN",
+    "price": 60.04,
+    "change_24h": 2.63,
+    "volume_24h": 14908554,
+    "high_24h": 60.94,
+    "low_24h": 59.14,
+    "rsi": 52.95,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.32,
+    "sector": "Property",
+    "timestamp": "2026-12-09T04:19:43.488577Z"
+  },
+  {
+    "symbol": "DELTA",
+    "name": "DELTA",
+    "price": 88.1,
+    "change_24h": -1.29,
+    "volume_24h": 3131627,
+    "high_24h": 89.42,
+    "low_24h": 86.78,
+    "rsi": 47.13,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.19,
+    "sector": "Electronics",
+    "timestamp": "2026-12-09T04:19:43.488592Z"
+  },
+  {
+    "symbol": "EA",
+    "name": "EA",
+    "price": 18.15,
+    "change_24h": -2.92,
+    "volume_24h": 27722106,
+    "high_24h": 18.43,
+    "low_24h": 17.88,
+    "rsi": 39.03,
     "macd": {
       "macd": 0,
       "signal": 0,
@@ -16,492 +320,17 @@
     "signal": "HOLD",
     "strength": 0.51,
     "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903456Z"
-  },
-  {
-    "symbol": "AOT",
-    "name": "AOT",
-    "price": 60.99,
-    "change_24h": -1.63,
-    "volume_24h": 4895818,
-    "high_24h": 61.9,
-    "low_24h": 60.07,
-    "rsi": 48.01,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.2,
-    "sector": "Transport",
-    "timestamp": "2026-12-08T19:47:54.903475Z"
-  },
-  {
-    "symbol": "ADVANC",
-    "name": "ADVANC",
-    "price": 262.54,
-    "change_24h": -2.04,
-    "volume_24h": 1109939,
-    "high_24h": 266.48,
-    "low_24h": 258.6,
-    "rsi": 38.42,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.44,
-    "sector": "Telecom",
-    "timestamp": "2026-12-08T19:47:54.903488Z"
-  },
-  {
-    "symbol": "CPALL",
-    "name": "CPALL",
-    "price": 56.38,
-    "change_24h": 0.23,
-    "volume_24h": 17372983,
-    "high_24h": 57.23,
-    "low_24h": 55.54,
-    "rsi": 49.72,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.03,
-    "sector": "Commerce",
-    "timestamp": "2026-12-08T19:47:54.903499Z"
-  },
-  {
-    "symbol": "SCC",
-    "name": "SCC",
-    "price": 352.68,
-    "change_24h": -2.03,
-    "volume_24h": 1999216,
-    "high_24h": 357.97,
-    "low_24h": 347.39,
-    "rsi": 43.0,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.34,
-    "sector": "Construction",
-    "timestamp": "2026-12-08T19:47:54.903510Z"
-  },
-  {
-    "symbol": "KBANK",
-    "name": "KBANK",
-    "price": 147.08,
-    "change_24h": -3.56,
-    "volume_24h": 4803983,
-    "high_24h": 149.28,
-    "low_24h": 144.87,
-    "rsi": 41.74,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.52,
-    "sector": "Banking",
-    "timestamp": "2026-12-08T19:47:54.903522Z"
-  },
-  {
-    "symbol": "SCB",
-    "name": "SCB",
-    "price": 99.97,
-    "change_24h": 4.4,
-    "volume_24h": 7353039,
-    "high_24h": 101.47,
-    "low_24h": 98.47,
-    "rsi": 59.83,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.64,
-    "sector": "Banking",
-    "timestamp": "2026-12-08T19:47:54.903532Z"
-  },
-  {
-    "symbol": "BBL",
-    "name": "BBL",
-    "price": 176.43,
-    "change_24h": 4.7,
-    "volume_24h": 1979583,
-    "high_24h": 179.07,
-    "low_24h": 173.78,
-    "rsi": 61.55,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.7,
-    "sector": "Banking",
-    "timestamp": "2026-12-08T19:47:54.903545Z"
-  },
-  {
-    "symbol": "GULF",
-    "name": "GULF",
-    "price": 46.88,
-    "change_24h": 3.59,
-    "volume_24h": 13851727,
-    "high_24h": 47.58,
-    "low_24h": 46.17,
-    "rsi": 51.11,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.38,
-    "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903558Z"
-  },
-  {
-    "symbol": "PTTEP",
-    "name": "PTTEP",
-    "price": 138.79,
-    "change_24h": 2.81,
-    "volume_24h": 2783068,
-    "high_24h": 140.87,
-    "low_24h": 136.71,
-    "rsi": 56.63,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.41,
-    "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903569Z"
-  },
-  {
-    "symbol": "BDMS",
-    "name": "BDMS",
-    "price": 29.94,
-    "change_24h": 4.13,
-    "volume_24h": 13191207,
-    "high_24h": 30.39,
-    "low_24h": 29.49,
-    "rsi": 52.32,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.46,
-    "sector": "Healthcare",
-    "timestamp": "2026-12-08T19:47:54.903579Z"
-  },
-  {
-    "symbol": "TRUE",
-    "name": "TRUE",
-    "price": 10.39,
-    "change_24h": 0.9,
-    "volume_24h": 56123462,
-    "high_24h": 10.55,
-    "low_24h": 10.24,
-    "rsi": 50.69,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.1,
-    "sector": "Telecom",
-    "timestamp": "2026-12-08T19:47:54.903589Z"
-  },
-  {
-    "symbol": "BEM",
-    "name": "BEM",
-    "price": 8.34,
-    "change_24h": -2.42,
-    "volume_24h": 55241032,
-    "high_24h": 8.47,
-    "low_24h": 8.22,
-    "rsi": 47.81,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.29,
-    "sector": "Transport",
-    "timestamp": "2026-12-08T19:47:54.903600Z"
-  },
-  {
-    "symbol": "MINT",
-    "name": "MINT",
-    "price": 33.1,
-    "change_24h": 3.43,
-    "volume_24h": 30662035,
-    "high_24h": 33.59,
-    "low_24h": 32.6,
-    "rsi": 52.71,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.4,
-    "sector": "Food",
-    "timestamp": "2026-12-08T19:47:54.903610Z"
-  },
-  {
-    "symbol": "CPN",
-    "name": "CPN",
-    "price": 59.53,
-    "change_24h": 1.77,
-    "volume_24h": 10849571,
-    "high_24h": 60.43,
-    "low_24h": 58.64,
-    "rsi": 51.22,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.2,
-    "sector": "Property",
-    "timestamp": "2026-12-08T19:47:54.903620Z"
-  },
-  {
-    "symbol": "DELTA",
-    "name": "DELTA",
-    "price": 86.48,
-    "change_24h": -3.1,
-    "volume_24h": 7166512,
-    "high_24h": 87.78,
-    "low_24h": 85.18,
-    "rsi": 49.51,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.32,
-    "sector": "Electronics",
-    "timestamp": "2026-12-08T19:47:54.903630Z"
-  },
-  {
-    "symbol": "EA",
-    "name": "EA",
-    "price": 18.68,
-    "change_24h": -0.13,
-    "volume_24h": 22051451,
-    "high_24h": 18.96,
-    "low_24h": 18.4,
-    "rsi": 51.09,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.04,
-    "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903640Z"
+    "timestamp": "2026-12-09T04:19:43.488604Z"
   },
   {
     "symbol": "GPSC",
     "name": "GPSC",
-    "price": 60.28,
-    "change_24h": 3.93,
-    "volume_24h": 11107743,
-    "high_24h": 61.18,
-    "low_24h": 59.38,
-    "rsi": 56.85,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.53,
-    "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903650Z"
-  },
-  {
-    "symbol": "INTUCH",
-    "name": "INTUCH",
-    "price": 85.71,
-    "change_24h": 0.83,
-    "volume_24h": 5240938,
-    "high_24h": 86.99,
-    "low_24h": 84.42,
-    "rsi": 47.95,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.12,
-    "sector": "Telecom",
-    "timestamp": "2026-12-08T19:47:54.903661Z"
-  },
-  {
-    "symbol": "IVL",
-    "name": "IVL",
-    "price": 32.51,
-    "change_24h": 0.8,
-    "volume_24h": 11480012,
-    "high_24h": 33.0,
-    "low_24h": 32.02,
-    "rsi": 55.64,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.19,
-    "sector": "Petrochemical",
-    "timestamp": "2026-12-08T19:47:54.903672Z"
-  },
-  {
-    "symbol": "KCE",
-    "name": "KCE",
-    "price": 44.08,
-    "change_24h": -2.05,
-    "volume_24h": 15740245,
-    "high_24h": 44.74,
-    "low_24h": 43.42,
-    "rsi": 49.51,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.21,
-    "sector": "Electronics",
-    "timestamp": "2026-12-08T19:47:54.903682Z"
-  },
-  {
-    "symbol": "KTB",
-    "name": "KTB",
-    "price": 22.03,
-    "change_24h": -3.39,
-    "volume_24h": 33940508,
-    "high_24h": 22.36,
-    "low_24h": 21.7,
-    "rsi": 39.94,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.54,
-    "sector": "Banking",
-    "timestamp": "2026-12-08T19:47:54.903692Z"
-  },
-  {
-    "symbol": "BANPU",
-    "name": "BANPU",
-    "price": 8.52,
-    "change_24h": 3.22,
-    "volume_24h": 88333825,
-    "high_24h": 8.64,
-    "low_24h": 8.39,
-    "rsi": 54.1,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.4,
-    "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903702Z"
-  },
-  {
-    "symbol": "BCP",
-    "name": "BCP",
-    "price": 27.77,
-    "change_24h": -0.83,
-    "volume_24h": 24475013,
-    "high_24h": 28.18,
-    "low_24h": 27.35,
-    "rsi": 50.07,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.08,
-    "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903712Z"
-  },
-  {
-    "symbol": "BH",
-    "name": "BH",
-    "price": 140.29,
-    "change_24h": -3.25,
-    "volume_24h": 3035961,
-    "high_24h": 142.4,
-    "low_24h": 138.19,
-    "rsi": 42.94,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.47,
-    "sector": "Healthcare",
-    "timestamp": "2026-12-08T19:47:54.903722Z"
-  },
-  {
-    "symbol": "BJC",
-    "name": "BJC",
-    "price": 31.21,
-    "change_24h": -0.93,
-    "volume_24h": 19967784,
-    "high_24h": 31.68,
-    "low_24h": 30.74,
-    "rsi": 49.78,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.1,
-    "sector": "Commerce",
-    "timestamp": "2026-12-08T19:47:54.903732Z"
-  },
-  {
-    "symbol": "BTS",
-    "name": "BTS",
-    "price": 6.61,
-    "change_24h": 4.96,
-    "volume_24h": 75063760,
-    "high_24h": 6.71,
-    "low_24h": 6.51,
-    "rsi": 54.67,
+    "price": 60.31,
+    "change_24h": 3.98,
+    "volume_24h": 12278238,
+    "high_24h": 61.21,
+    "low_24h": 59.4,
+    "rsi": 59.73,
     "macd": {
       "macd": 0,
       "signal": 0,
@@ -509,246 +338,18 @@
     },
     "signal": "HOLD",
     "strength": 0.59,
-    "sector": "Transport",
-    "timestamp": "2026-12-08T19:47:54.903743Z"
-  },
-  {
-    "symbol": "CBG",
-    "name": "CBG",
-    "price": 132.57,
-    "change_24h": 3.17,
-    "volume_24h": 7151142,
-    "high_24h": 134.56,
-    "low_24h": 130.59,
-    "rsi": 55.85,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.43,
-    "sector": "Food",
-    "timestamp": "2026-12-08T19:47:54.903753Z"
-  },
-  {
-    "symbol": "CENTEL",
-    "name": "CENTEL",
-    "price": 37.82,
-    "change_24h": -1.75,
-    "volume_24h": 19575278,
-    "high_24h": 38.39,
-    "low_24h": 37.26,
-    "rsi": 37.96,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.42,
-    "sector": "Hotel",
-    "timestamp": "2026-12-08T19:47:54.903764Z"
-  },
-  {
-    "symbol": "COM7",
-    "name": "COM7",
-    "price": 29.23,
-    "change_24h": 1.66,
-    "volume_24h": 26146459,
-    "high_24h": 29.67,
-    "low_24h": 28.79,
-    "rsi": 57.05,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.31,
-    "sector": "Commerce",
-    "timestamp": "2026-12-08T19:47:54.903774Z"
-  },
-  {
-    "symbol": "CRC",
-    "name": "CRC",
-    "price": 36.33,
-    "change_24h": 3.79,
-    "volume_24h": 22330959,
-    "high_24h": 36.87,
-    "low_24h": 35.78,
-    "rsi": 52.66,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.43,
-    "sector": "Commerce",
-    "timestamp": "2026-12-08T19:47:54.903784Z"
-  },
-  {
-    "symbol": "EGCO",
-    "name": "EGCO",
-    "price": 155.45,
-    "change_24h": -1.61,
-    "volume_24h": 4329387,
-    "high_24h": 157.78,
-    "low_24h": 153.12,
-    "rsi": 44.59,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.27,
     "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903794Z"
+    "timestamp": "2026-12-09T04:19:43.488616Z"
   },
   {
-    "symbol": "GLOBAL",
-    "name": "GLOBAL",
-    "price": 18.23,
-    "change_24h": 0.14,
-    "volume_24h": 50924051,
-    "high_24h": 18.5,
-    "low_24h": 17.95,
-    "rsi": 51.82,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.05,
-    "sector": "Food",
-    "timestamp": "2026-12-08T19:47:54.903803Z"
-  },
-  {
-    "symbol": "HMPRO",
-    "name": "HMPRO",
-    "price": 14.51,
-    "change_24h": -0.62,
-    "volume_24h": 31836696,
-    "high_24h": 14.73,
-    "low_24h": 14.29,
-    "rsi": 47.28,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.12,
-    "sector": "Commerce",
-    "timestamp": "2026-12-08T19:47:54.903813Z"
-  },
-  {
-    "symbol": "IRPC",
-    "name": "IRPC",
-    "price": 3.47,
-    "change_24h": 1.53,
-    "volume_24h": 148953965,
-    "high_24h": 3.52,
-    "low_24h": 3.42,
-    "rsi": 51.75,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.19,
-    "sector": "Petrochemical",
-    "timestamp": "2026-12-08T19:47:54.903823Z"
-  },
-  {
-    "symbol": "JMT",
-    "name": "JMT",
-    "price": 21.5,
-    "change_24h": -2.73,
-    "volume_24h": 24506315,
-    "high_24h": 21.82,
-    "low_24h": 21.18,
-    "rsi": 46.93,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.33,
-    "sector": "Finance",
-    "timestamp": "2026-12-08T19:47:54.903833Z"
-  },
-  {
-    "symbol": "JMART",
-    "name": "JMART",
-    "price": 16.34,
-    "change_24h": 3.42,
-    "volume_24h": 42519562,
-    "high_24h": 16.59,
-    "low_24h": 16.1,
-    "rsi": 51.97,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.38,
-    "sector": "Commerce",
-    "timestamp": "2026-12-08T19:47:54.903843Z"
-  },
-  {
-    "symbol": "TIDLOR",
-    "name": "TIDLOR",
-    "price": 18.18,
-    "change_24h": -1.75,
-    "volume_24h": 35426406,
-    "high_24h": 18.45,
-    "low_24h": 17.9,
-    "rsi": 50.42,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.18,
-    "sector": "Finance",
-    "timestamp": "2026-12-08T19:47:54.903852Z"
-  },
-  {
-    "symbol": "TTB",
-    "name": "TTB",
-    "price": 1.71,
-    "change_24h": -3.71,
-    "volume_24h": 154208163,
-    "high_24h": 1.74,
-    "low_24h": 1.69,
-    "rsi": 40.46,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.56,
-    "sector": "Banking",
-    "timestamp": "2026-12-08T19:47:54.903862Z"
-  },
-  {
-    "symbol": "TU",
-    "name": "TU",
-    "price": 14.64,
-    "change_24h": -2.41,
-    "volume_24h": 16707282,
-    "high_24h": 14.86,
-    "low_24h": 14.42,
-    "rsi": 42.47,
+    "symbol": "INTUCH",
+    "name": "INTUCH",
+    "price": 87.28,
+    "change_24h": 2.68,
+    "volume_24h": 5088522,
+    "high_24h": 88.59,
+    "low_24h": 85.97,
+    "rsi": 55.98,
     "macd": {
       "macd": 0,
       "signal": 0,
@@ -756,18 +357,75 @@
     },
     "signal": "HOLD",
     "strength": 0.39,
-    "sector": "Food",
-    "timestamp": "2026-12-08T19:47:54.903873Z"
+    "sector": "Telecom",
+    "timestamp": "2026-12-09T04:19:43.488632Z"
   },
   {
-    "symbol": "WHA",
-    "name": "WHA",
-    "price": 4.54,
-    "change_24h": -0.55,
-    "volume_24h": 114303623,
-    "high_24h": 4.6,
-    "low_24h": 4.47,
-    "rsi": 45.57,
+    "symbol": "IVL",
+    "name": "IVL",
+    "price": 32.62,
+    "change_24h": 1.15,
+    "volume_24h": 15216513,
+    "high_24h": 33.11,
+    "low_24h": 32.13,
+    "rsi": 49.45,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.13,
+    "sector": "Petrochemical",
+    "timestamp": "2026-12-09T04:19:43.488644Z"
+  },
+  {
+    "symbol": "KCE",
+    "name": "KCE",
+    "price": 42.97,
+    "change_24h": -4.5,
+    "volume_24h": 8409114,
+    "high_24h": 43.62,
+    "low_24h": 42.33,
+    "rsi": 42.35,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.6,
+    "sector": "Electronics",
+    "timestamp": "2026-12-09T04:19:43.488656Z"
+  },
+  {
+    "symbol": "KTB",
+    "name": "KTB",
+    "price": 23.13,
+    "change_24h": 1.45,
+    "volume_24h": 41600586,
+    "high_24h": 23.48,
+    "low_24h": 22.78,
+    "rsi": 50.56,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.16,
+    "sector": "Banking",
+    "timestamp": "2026-12-09T04:19:43.488668Z"
+  },
+  {
+    "symbol": "BANPU",
+    "name": "BANPU",
+    "price": 8.16,
+    "change_24h": -1.14,
+    "volume_24h": 96680625,
+    "high_24h": 8.28,
+    "low_24h": 8.03,
+    "rsi": 48.66,
     "macd": {
       "macd": 0,
       "signal": 0,
@@ -775,94 +433,379 @@
     },
     "signal": "HOLD",
     "strength": 0.14,
+    "sector": "Energy",
+    "timestamp": "2026-12-09T04:19:43.488680Z"
+  },
+  {
+    "symbol": "BCP",
+    "name": "BCP",
+    "price": 29.16,
+    "change_24h": 4.13,
+    "volume_24h": 25330577,
+    "high_24h": 29.59,
+    "low_24h": 28.72,
+    "rsi": 60.54,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.62,
+    "sector": "Energy",
+    "timestamp": "2026-12-09T04:19:43.488692Z"
+  },
+  {
+    "symbol": "BH",
+    "name": "BH",
+    "price": 152.05,
+    "change_24h": 4.86,
+    "volume_24h": 4479257,
+    "high_24h": 154.33,
+    "low_24h": 149.77,
+    "rsi": 63.86,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.76,
+    "sector": "Healthcare",
+    "timestamp": "2026-12-09T04:19:43.488703Z"
+  },
+  {
+    "symbol": "BJC",
+    "name": "BJC",
+    "price": 31.13,
+    "change_24h": -1.16,
+    "volume_24h": 19771949,
+    "high_24h": 31.6,
+    "low_24h": 30.67,
+    "rsi": 51.17,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.14,
+    "sector": "Commerce",
+    "timestamp": "2026-12-09T04:19:43.488715Z"
+  },
+  {
+    "symbol": "BTS",
+    "name": "BTS",
+    "price": 6.59,
+    "change_24h": 4.62,
+    "volume_24h": 62930102,
+    "high_24h": 6.69,
+    "low_24h": 6.49,
+    "rsi": 53.97,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.54,
+    "sector": "Transport",
+    "timestamp": "2026-12-09T04:19:43.488727Z"
+  },
+  {
+    "symbol": "CBG",
+    "name": "CBG",
+    "price": 128.79,
+    "change_24h": 0.22,
+    "volume_24h": 2817477,
+    "high_24h": 130.72,
+    "low_24h": 126.85,
+    "rsi": 46.99,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.08,
+    "sector": "Food",
+    "timestamp": "2026-12-09T04:19:43.488738Z"
+  },
+  {
+    "symbol": "CENTEL",
+    "name": "CENTEL",
+    "price": 40.24,
+    "change_24h": 4.51,
+    "volume_24h": 20554443,
+    "high_24h": 40.84,
+    "low_24h": 39.63,
+    "rsi": 58.55,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.62,
+    "sector": "Hotel",
+    "timestamp": "2026-12-09T04:19:43.488752Z"
+  },
+  {
+    "symbol": "COM7",
+    "name": "COM7",
+    "price": 28.62,
+    "change_24h": -0.45,
+    "volume_24h": 14869322,
+    "high_24h": 29.05,
+    "low_24h": 28.19,
+    "rsi": 52.43,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.09,
+    "sector": "Commerce",
+    "timestamp": "2026-12-09T04:19:43.488763Z"
+  },
+  {
+    "symbol": "CRC",
+    "name": "CRC",
+    "price": 33.85,
+    "change_24h": -3.28,
+    "volume_24h": 19459244,
+    "high_24h": 34.36,
+    "low_24h": 33.34,
+    "rsi": 39.59,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.54,
+    "sector": "Commerce",
+    "timestamp": "2026-12-09T04:19:43.488775Z"
+  },
+  {
+    "symbol": "EGCO",
+    "name": "EGCO",
+    "price": 162.71,
+    "change_24h": 2.98,
+    "volume_24h": 3095572,
+    "high_24h": 165.15,
+    "low_24h": 160.27,
+    "rsi": 52.91,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.36,
+    "sector": "Energy",
+    "timestamp": "2026-12-09T04:19:43.488786Z"
+  },
+  {
+    "symbol": "GLOBAL",
+    "name": "GLOBAL",
+    "price": 18.91,
+    "change_24h": 3.9,
+    "volume_24h": 53265372,
+    "high_24h": 19.19,
+    "low_24h": 18.63,
+    "rsi": 53.04,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.45,
+    "sector": "Food",
+    "timestamp": "2026-12-09T04:19:43.488798Z"
+  },
+  {
+    "symbol": "HMPRO",
+    "name": "HMPRO",
+    "price": 14.63,
+    "change_24h": 0.18,
+    "volume_24h": 22209120,
+    "high_24h": 14.85,
+    "low_24h": 14.41,
+    "rsi": 48.04,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.06,
+    "sector": "Commerce",
+    "timestamp": "2026-12-09T04:19:43.488809Z"
+  },
+  {
+    "symbol": "IRPC",
+    "name": "IRPC",
+    "price": 3.26,
+    "change_24h": -4.77,
+    "volume_24h": 183013743,
+    "high_24h": 3.31,
+    "low_24h": 3.21,
+    "rsi": 43.52,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.61,
+    "sector": "Petrochemical",
+    "timestamp": "2026-12-09T04:19:43.488821Z"
+  },
+  {
+    "symbol": "JMT",
+    "name": "JMT",
+    "price": 22.98,
+    "change_24h": 3.98,
+    "volume_24h": 32072858,
+    "high_24h": 23.32,
+    "low_24h": 22.64,
+    "rsi": 53.07,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.46,
+    "sector": "Finance",
+    "timestamp": "2026-12-09T04:19:43.488832Z"
+  },
+  {
+    "symbol": "JMART",
+    "name": "JMART",
+    "price": 16.31,
+    "change_24h": 3.25,
+    "volume_24h": 33713846,
+    "high_24h": 16.56,
+    "low_24h": 16.07,
+    "rsi": 50.59,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.34,
+    "sector": "Commerce",
+    "timestamp": "2026-12-09T04:19:43.488846Z"
+  },
+  {
+    "symbol": "TIDLOR",
+    "name": "TIDLOR",
+    "price": 18.39,
+    "change_24h": -0.61,
+    "volume_24h": 31140402,
+    "high_24h": 18.66,
+    "low_24h": 18.11,
+    "rsi": 50.67,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.07,
+    "sector": "Finance",
+    "timestamp": "2026-12-09T04:19:43.488857Z"
+  },
+  {
+    "symbol": "TTB",
+    "name": "TTB",
+    "price": 1.84,
+    "change_24h": 3.24,
+    "volume_24h": 305537948,
+    "high_24h": 1.87,
+    "low_24h": 1.81,
+    "rsi": 58.16,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.49,
+    "sector": "Banking",
+    "timestamp": "2026-12-09T04:19:43.488886Z"
+  },
+  {
+    "symbol": "TU",
+    "name": "TU",
+    "price": 14.84,
+    "change_24h": -1.04,
+    "volume_24h": 50154671,
+    "high_24h": 15.07,
+    "low_24h": 14.62,
+    "rsi": 45.76,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.19,
+    "sector": "Food",
+    "timestamp": "2026-12-09T04:19:43.488902Z"
+  },
+  {
+    "symbol": "WHA",
+    "name": "WHA",
+    "price": 4.38,
+    "change_24h": -3.86,
+    "volume_24h": 111168786,
+    "high_24h": 4.45,
+    "low_24h": 4.32,
+    "rsi": 47.32,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.44,
     "sector": "Property",
-    "timestamp": "2026-12-08T19:47:54.903883Z"
+    "timestamp": "2026-12-09T04:19:43.488914Z"
   },
   {
     "symbol": "OR",
     "name": "OR",
-    "price": 17.65,
-    "change_24h": -3.53,
-    "volume_24h": 14978709,
-    "high_24h": 17.92,
-    "low_24h": 17.39,
-    "rsi": 48.33,
+    "price": 18.16,
+    "change_24h": -0.75,
+    "volume_24h": 22221882,
+    "high_24h": 18.44,
+    "low_24h": 17.89,
+    "rsi": 43.63,
     "macd": {
       "macd": 0,
       "signal": 0,
       "histogram": 0
     },
     "signal": "HOLD",
-    "strength": 0.39,
+    "strength": 0.2,
     "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903893Z"
+    "timestamp": "2026-12-09T04:19:43.488926Z"
   },
   {
     "symbol": "AWC",
     "name": "AWC",
-    "price": 4.58,
-    "change_24h": -4.88,
-    "volume_24h": 176957429,
-    "high_24h": 4.65,
-    "low_24h": 4.52,
-    "rsi": 46.97,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.55,
-    "sector": "Property",
-    "timestamp": "2026-12-08T19:47:54.903903Z"
-  },
-  {
-    "symbol": "OSP",
-    "name": "OSP",
-    "price": 25.24,
-    "change_24h": 3.0,
-    "volume_24h": 39853136,
-    "high_24h": 25.61,
-    "low_24h": 24.86,
-    "rsi": 52.25,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.35,
-    "sector": "Commerce",
-    "timestamp": "2026-12-08T19:47:54.903912Z"
-  },
-  {
-    "symbol": "SAWAD",
-    "name": "SAWAD",
-    "price": 40.9,
-    "change_24h": -3.18,
-    "volume_24h": 9484050,
-    "high_24h": 41.52,
-    "low_24h": 40.29,
-    "rsi": 38.55,
-    "macd": {
-      "macd": 0,
-      "signal": 0,
-      "histogram": 0
-    },
-    "signal": "HOLD",
-    "strength": 0.55,
-    "sector": "Finance",
-    "timestamp": "2026-12-08T19:47:54.903922Z"
-  },
-  {
-    "symbol": "STGT",
-    "name": "STGT",
-    "price": 10.75,
-    "change_24h": -4.01,
-    "volume_24h": 39519599,
-    "high_24h": 10.91,
-    "low_24h": 10.59,
-    "rsi": 46.47,
+    "price": 5.02,
+    "change_24h": 4.11,
+    "volume_24h": 150183787,
+    "high_24h": 5.09,
+    "low_24h": 4.94,
+    "rsi": 53.16,
     "macd": {
       "macd": 0,
       "signal": 0,
@@ -870,64 +813,121 @@
     },
     "signal": "HOLD",
     "strength": 0.47,
+    "sector": "Property",
+    "timestamp": "2026-12-09T04:19:43.488937Z"
+  },
+  {
+    "symbol": "OSP",
+    "name": "OSP",
+    "price": 25.49,
+    "change_24h": 4.05,
+    "volume_24h": 14099049,
+    "high_24h": 25.87,
+    "low_24h": 25.11,
+    "rsi": 58.58,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.58,
+    "sector": "Commerce",
+    "timestamp": "2026-12-09T04:19:43.488948Z"
+  },
+  {
+    "symbol": "SAWAD",
+    "name": "SAWAD",
+    "price": 42.48,
+    "change_24h": 0.55,
+    "volume_24h": 11108209,
+    "high_24h": 43.12,
+    "low_24h": 41.85,
+    "rsi": 56.87,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.19,
+    "sector": "Finance",
+    "timestamp": "2026-12-09T04:19:43.488960Z"
+  },
+  {
+    "symbol": "STGT",
+    "name": "STGT",
+    "price": 11.26,
+    "change_24h": 0.56,
+    "volume_24h": 87334279,
+    "high_24h": 11.43,
+    "low_24h": 11.09,
+    "rsi": 55.02,
+    "macd": {
+      "macd": 0,
+      "signal": 0,
+      "histogram": 0
+    },
+    "signal": "HOLD",
+    "strength": 0.16,
     "sector": "Rubber",
-    "timestamp": "2026-12-08T19:47:54.903932Z"
+    "timestamp": "2026-12-09T04:19:43.488971Z"
   },
   {
     "symbol": "TISCO",
     "name": "TISCO",
-    "price": 99.44,
-    "change_24h": 0.95,
-    "volume_24h": 7048333,
-    "high_24h": 100.93,
-    "low_24h": 97.95,
-    "rsi": 49.43,
+    "price": 103.07,
+    "change_24h": 4.64,
+    "volume_24h": 7527659,
+    "high_24h": 104.62,
+    "low_24h": 101.52,
+    "rsi": 60.15,
     "macd": {
       "macd": 0,
       "signal": 0,
       "histogram": 0
     },
     "signal": "HOLD",
-    "strength": 0.11,
+    "strength": 0.67,
     "sector": "Banking",
-    "timestamp": "2026-12-08T19:47:54.903942Z"
+    "timestamp": "2026-12-09T04:19:43.488983Z"
   },
   {
     "symbol": "TOP",
     "name": "TOP",
-    "price": 42.76,
-    "change_24h": 0.01,
-    "volume_24h": 17341370,
-    "high_24h": 43.4,
-    "low_24h": 42.11,
-    "rsi": 48.74,
+    "price": 41.73,
+    "change_24h": -2.39,
+    "volume_24h": 16891182,
+    "high_24h": 42.36,
+    "low_24h": 41.1,
+    "rsi": 50.23,
     "macd": {
       "macd": 0,
       "signal": 0,
       "histogram": 0
     },
     "signal": "HOLD",
-    "strength": 0.03,
+    "strength": 0.24,
     "sector": "Energy",
-    "timestamp": "2026-12-08T19:47:54.903951Z"
+    "timestamp": "2026-12-09T04:19:43.488994Z"
   },
   {
     "symbol": "MTC",
     "name": "MTC",
-    "price": 40.49,
-    "change_24h": -3.6,
-    "volume_24h": 23412988,
-    "high_24h": 41.09,
-    "low_24h": 39.88,
-    "rsi": 42.14,
+    "price": 43.49,
+    "change_24h": 3.55,
+    "volume_24h": 7044446,
+    "high_24h": 44.14,
+    "low_24h": 42.84,
+    "rsi": 51.81,
     "macd": {
       "macd": 0,
       "signal": 0,
       "histogram": 0
     },
     "signal": "HOLD",
-    "strength": 0.52,
+    "strength": 0.39,
     "sector": "Finance",
-    "timestamp": "2026-12-08T19:47:54.903961Z"
+    "timestamp": "2026-12-09T04:19:43.489006Z"
   }
 ]
